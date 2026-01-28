@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #000000, #764ba2);
+}
+
+.qr-app {
+  width: 360px;
+  padding: 28px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  color: white;
+  text-align: center;
+}
+
+.qr-app h1 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.qr-app p {
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 16px;
+}
+
+.qr-app input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.qr-app button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  color: #333;
+  font-weight: 600;
+  font-size: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.qr-app button:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.qr-box {
+  margin-top: 22px;
+  animation: fadeUp 0.6s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.qr-box img {
+  width: 160px;
+  background: white;
+  padding: 10px;
+  border-radius: 14px;
+}
+
+.qr-box a {
+  display: block;
+  margin-top: 12px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.qr-box a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  margin-top: 12px;
+  color: #ffd6d6;
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
